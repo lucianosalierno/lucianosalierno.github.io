@@ -340,6 +340,38 @@ header{background:#55654A;backdrop-filter:none;-webkit-backdrop-filter:none;bord
 .kpi div{border-color:rgba(255,255,255,.18)!important}
 .hero .btn.ghost{backdrop-filter:none;-webkit-backdrop-filter:none;background:#55654A;border-color:#55654A;color:#fff}
 .hero .btn{box-shadow:0 10px 24px -10px rgba(0,0,0,.6)}
+
+/* ===== PROVA 4: verdi decisi, niente trasparenze, galleria con categorie ===== */
+:root{--g1:#25491F;--g2:#33652A;--g3:#4F8A37;--olive:#33652A;--olive2:#33652A;--leaf:#6FA544}
+.note{background:#1F3D1A;color:#E9EFDF}
+header,header.sc{background:#25491F;backdrop-filter:none;-webkit-backdrop-filter:none}
+.label{color:#33652A}
+.btn.pri{background:#33652A;border-color:#33652A;color:#fff}
+.btn.light,.lang button[aria-pressed=true],nav .call{color:#25491F}
+.kpi{background:#25491F}
+.hero .btn.ghost{background:#33652A;border-color:#33652A}
+.work{background:#1E3B19}
+.work .label{color:#B8DB8F}
+.italy{background:#33652A}
+.info{background:#25491F}
+footer{background:#1B3317}
+.grp h3{border-bottom-color:#33652A}
+.vals div{border-color:var(--line)}
+.ba .tg,.mosaic i,.gal span{background:#25491F;backdrop-filter:none;-webkit-backdrop-filter:none}
+.card .tag{color:#33652A}
+.hero h1 em{color:#D9EDB5}
+.vids{grid-template-columns:repeat(3,minmax(0,1fr))}
+.gal-f{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin:0 auto clamp(22px,3vw,34px)}
+.gal-f button{all:unset;cursor:pointer;padding:10px 20px;border-radius:999px;border:1.5px solid #33652A;color:#25491F;font-weight:700;font-size:14.5px;background:var(--paper);transition:background .2s,color .2s}
+.gal-f button:hover{background:#E3ECD6}
+.gal-f button[aria-pressed=true]{background:#33652A;color:#fff}
+.gal-f button:focus-visible{outline:3px solid var(--leaf);outline-offset:2px}
+.gal{grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:auto;grid-auto-flow:row;gap:14px}
+.gal button{aspect-ratio:4/3;grid-column:auto!important;grid-row:auto!important}
+.gal button.hide{display:none!important}
+.gal span{left:10px;right:10px;bottom:10px;width:fit-content;max-width:calc(100% - 20px)}
+@media(max-width:1020px){.gal{grid-template-columns:repeat(3,minmax(0,1fr))}.vids{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.gal{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.gal span{font-size:11px;left:6px;bottom:6px;padding:4px 8px}.gal-f{gap:7px}.gal-f button{padding:8px 13px;font-size:13px}}
 </style>
 </head>
 <body>
@@ -356,12 +388,12 @@ header{background:#55654A;backdrop-filter:none;-webkit-backdrop-filter:none;bord
  <symbol id="tree" viewBox="0 0 80 64"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M40 60V34m0 8-10-9m10 4 11-10m-11 1-6-10m6 10 7-12"/><path d="M16 60h48"/></g><g fill="currentColor"><circle cx="40" cy="10" r="4"/><circle cx="30" cy="13" r="3.6"/><circle cx="50" cy="13" r="3.6"/><circle cx="22" cy="19" r="3.4"/><circle cx="58" cy="19" r="3.4"/><circle cx="35" cy="20" r="3.2"/><circle cx="46" cy="20" r="3.2"/><circle cx="16" cy="27" r="3"/><circle cx="64" cy="27" r="3"/><circle cx="27" cy="27" r="3"/><circle cx="54" cy="27" r="3"/><circle cx="40" cy="27" r="2.8"/><circle cx="21" cy="34" r="2.6"/><circle cx="59" cy="34" r="2.6"/></g></symbol>
 </defs></svg>
 
-<div class="note" data-k="note">Prova colori: verde più chiaro</div>
+<div class="note" data-k="note">Anteprima di prova: nuove foto e colori</div>
 
 <header><div class="wrap">
  <a class="logo" href="#top" aria-label="Landscape Annunziata - Professionisti del verde"><svg class="lg-m" viewBox="0 0 554 415" aria-hidden="true"><use href="#lg-mark"/></svg><svg class="lg-t" viewBox="0 0 865 239" aria-hidden="true"><use href="#lg-text"/></svg><svg class="lg-n" viewBox="0 0 647 158" aria-hidden="true"><use href="#lg-name"/></svg></a>
  <nav aria-label="Menu">
-  <a class="lk" href="#servizi" data-k="n1">Servizi</a><a class="lk" href="#lavori" data-k="n2">Lavori</a><a class="lk" href="#chi-siamo" data-k="n3">Chi siamo</a><a class="lk" href="#contatti" data-k="n4">Contatti</a>
+  <a class="lk" href="#servizi" data-k="n1">Servizi</a><a class="lk" href="#lavori" data-k="n2">Lavori</a><a class="lk" href="#galleria" data-k="n5">Galleria</a><a class="lk" href="#chi-siamo" data-k="n3">Chi siamo</a><a class="lk" href="#contatti" data-k="n4">Contatti</a>
   <div class="lang" role="group" aria-label="Lingua / Language"><button type="button" data-l="it" aria-pressed="true">IT</button><button type="button" data-l="en" aria-pressed="false">EN</button></div>
   <a class="call" href="tel:+393314004570" aria-label="Telefono"><svg aria-hidden="true"><use href="#ph"/></svg><span data-k="call">Chiama</span></a>
  </nav>
@@ -369,7 +401,7 @@ header{background:#55654A;backdrop-filter:none;-webkit-backdrop-filter:none;bord
 
 <main id="top">
 <section class="hero">
- <img src="../landscape-annunziata/img/hero.jpg" alt="Prato curato tra gli agrumi" width="1440" height="900" fetchpriority="high" data-ka="a_hero">
+ <img src="../landscape-annunziata/img/hero-mercatello.jpg" alt="Parco del Mercatello, Salerno" width="2048" height="1152" fetchpriority="high" data-ka="a_hero">
  <div class="txt">
   <h1 data-k="h1">Giardinieri dal 1964, <em>esperti in ogni intervento sul verde</em></h1>
   <p data-k="hp">Progettazione, realizzazione e manutenzione di parchi e giardini, potature anche in tree climbing, mitigazione di impianti fotovoltaici e bonifica di aree verdi. Per privati, condomini, aziende ed enti pubblici, da Trecase in tutta Italia.</p>
@@ -387,19 +419,11 @@ header{background:#55654A;backdrop-filter:none;-webkit-backdrop-filter:none;bord
  <div class="wrap">
   <div class="sec-h"><div><div class="label" data-k="l1">Servizi</div><h2 data-k="s1">Esperti in ogni intervento sul verde</h2></div><p data-k="s1p">Dal 1964 progettiamo, realizziamo e curiamo spazi verdi di ogni dimensione. Ogni lavoro è seguito dalla nostra squadra con la stessa esperienza e mezzi professionali, dal giardino di casa al parco pubblico.</p></div>
   <div class="feat">
-   <article class="card"><div class="pic"><img src="../landscape-annunziata/img/giardino.jpg" alt="Giardino con prato e camminamento in pietra" loading="lazy" width="1060" height="795" data-ka="a_pi"></div>
+   <article class="card"><div class="pic"><img src="../landscape-annunziata/img/card-giardino.jpg" alt="Giardino con prato e vialetto curvo" loading="lazy" width="1200" height="900" data-ka="a_pi"></div>
     <div class="in"><span class="tag" data-k="c1t">Verde pubblico e privato</span><h3 data-k="c1h">Realizzazione di parchi e giardini</h3><p data-k="c1p">Progettiamo e realizziamo giardini, parchi e terrazze verdi: tappeti erbosi, aiuole, alberature e impianti di irrigazione, chiavi in mano.</p></div></article>
-   <article class="card"><div class="pic"><svg viewBox="0 0 400 300" role="img" aria-label="Impianto fotovoltaico">
-    <defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#BFD5E2"/><stop offset="1" stop-color="#E7EEE6"/></linearGradient><linearGradient id="pv" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3C5378"/><stop offset="1" stop-color="#22324D"/></linearGradient></defs>
-    <rect width="400" height="300" fill="url(#sky)"/><circle cx="318" cy="70" r="30" fill="#F4E6B8"/>
-    <path d="M0 160 Q90 128 190 148 T400 136 V300 H0Z" fill="#9CAE66"/><path d="M0 190 Q120 176 240 186 T400 182 V300 H0Z" fill="#7F9245"/>
-    <g fill="#566A2E"><ellipse cx="22" cy="170" rx="26" ry="22"/><ellipse cx="62" cy="164" rx="24" ry="24"/><ellipse cx="98" cy="170" rx="20" ry="18"/><ellipse cx="340" cy="160" rx="24" ry="22"/><ellipse cx="380" cy="166" rx="22" ry="20"/></g>
-    <g><path d="M56 232 L104 194 H236 L188 232Z" fill="url(#pv)"/><path d="M196 232 L244 194 H350 L302 232Z" fill="url(#pv)"/><path d="M96 272 L144 234 H276 L228 272Z" fill="url(#pv)"/><path d="M236 272 L284 234 H390 L342 272Z" fill="url(#pv)"/>
-    <g stroke="#8FA6CF" stroke-width="1" opacity=".45"><path d="M80 213 H212M137 253 H252M220 213 H326M260 253 H366"/><path d="M137 194 L89 232M170 194 L122 232M203 194 L155 232M276 194 L228 232M310 194 L262 232M177 234 L129 272M210 234 L162 272M243 234 L195 272M318 234 L270 272M352 234 L304 272"/></g>
-    <g stroke="#454A36" stroke-width="4"><path d="M110 232v12M240 232v12M150 272v12M280 272v12"/></g></g>
-    <g stroke="#B5C774" stroke-width="2" stroke-linecap="round"><path d="M30 292l4-12M42 294l2-12M54 290l5-11M18 292l2-9M380 294l3-12M368 292l5-11"/></g></svg></div>
+   <article class="card"><div class="pic"><img src="../landscape-annunziata/img/card-fotovoltaico.jpg" alt="Impianto fotovoltaico con erba tagliata tra i filari" loading="lazy" width="1200" height="900" data-ka="a_pv"></div>
     <div class="in"><span class="tag" data-k="c2t">Impianti fotovoltaici</span><h3 data-k="c2h">Mitigazione di impianti fotovoltaici</h3><p data-k="c2p">Taglio dell'erba sotto e tra i pannelli, pulizia dei moduli e piantumazione di siepi e alberature di schermatura richieste dai Comuni, per impianti puliti, efficienti e ben inseriti nel paesaggio.</p></div></article>
-   <article class="card"><div class="pic"><img src="../landscape-annunziata/img/bonifica.jpg" alt="Trattore con trinciatrice forestale al lavoro" loading="lazy" width="1100" height="825" data-ka="a_tr"></div>
+   <article class="card"><div class="pic"><img src="../landscape-annunziata/img/card-bonifica.jpg" alt="Trattore con trinciatrice forestale al lavoro" loading="lazy" width="1200" height="900" data-ka="a_tr"></div>
     <div class="in"><span class="tag" data-k="c3t">Aree verdi e terreni</span><h3 data-k="c3h">Manutenzione e bonifica di aree verdi</h3><p data-k="c3p">Manutenzione programmata di parchi, giardini e aree verdi e recupero di terreni incolti con trattore da 130 cavalli, trinciatrici forestali e biotrituratore.</p></div></article>
   </div>
  </div>
@@ -423,10 +447,12 @@ header{background:#55654A;backdrop-filter:none;-webkit-backdrop-filter:none;bord
  <div class="wrap">
   <div class="sec-h"><div><div class="label" data-k="lv">In cantiere</div><h2 data-k="sv">La squadra al lavoro</h2></div><p data-k="svp">Qualche istante dai nostri cantieri: potature in quota, terreni bonificati, nuovi prati e aiuole che prendono forma.</p></div>
   <div class="vids">
-   <figure class="vid"><video src="../landscape-annunziata/vid/palme.mp4" poster="../landscape-annunziata/vid/palme.jpg" muted loop playsinline preload="none" aria-label="Potatura di palme alte"></video><figcaption data-k="v1">Potatura di palme alte</figcaption></figure>
+   <figure class="vid"><video src="../landscape-annunziata/vid/abbattimento-piattaforma.mp4" poster="../landscape-annunziata/vid/abbattimento-piattaforma.jpg" muted loop playsinline preload="none" aria-label="Abbattimento controllato con piattaforma aerea"></video><figcaption data-k="v5">Abbattimento controllato con piattaforma aerea</figcaption></figure>
+   <figure class="vid"><video src="../landscape-annunziata/vid/potatura-pino.mp4" poster="../landscape-annunziata/vid/potatura-pino.jpg" muted loop playsinline preload="none" aria-label="Potatura di un pino in quota"></video><figcaption data-k="v6">Potatura di un pino in quota</figcaption></figure>
+   <figure class="vid"><video src="../landscape-annunziata/vid/pino-piattaforma.mp4" poster="../landscape-annunziata/vid/pino-piattaforma.jpg" muted loop playsinline preload="none" aria-label="Potatura di pini con piattaforma"></video><figcaption data-k="v7">Potatura di pini con piattaforma</figcaption></figure>
    <figure class="vid"><video src="../landscape-annunziata/vid/trinciatura.mp4" poster="../landscape-annunziata/vid/trinciatura.jpg" muted loop playsinline preload="none" aria-label="Trinciatura di un terreno incolto"></video><figcaption data-k="v2">Trinciatura di un terreno incolto</figcaption></figure>
    <figure class="vid"><video src="../landscape-annunziata/vid/fresatura.mp4" poster="../landscape-annunziata/vid/fresatura.jpg" muted loop playsinline preload="none" aria-label="Preparazione del terreno con fresa"></video><figcaption data-k="v3">Preparazione del terreno con fresa</figcaption></figure>
-   <figure class="vid"><video src="../landscape-annunziata/vid/messa-a-dimora.mp4" poster="../landscape-annunziata/vid/messa-a-dimora.jpg" muted loop playsinline preload="none" aria-label="Posa del prato a rotoli"></video><figcaption data-k="v4">Posa del prato a rotoli e aiuole</figcaption></figure>
+   <figure class="vid"><video src="../landscape-annunziata/vid/messa-a-dimora.mp4" poster="../landscape-annunziata/vid/messa-a-dimora.jpg" muted loop playsinline preload="none" aria-label="Posa del prato a rotoli e aiuole"></video><figcaption data-k="v4">Posa del prato a rotoli e aiuole</figcaption></figure>
   </div>
   <div class="ig-w"><a class="ig" href="https://www.instagram.com/landscape_annunziata/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></g></svg><span data-k="igl">Altri video su Instagram</span></a></div>
  </div>
@@ -446,12 +472,12 @@ header{background:#55654A;backdrop-filter:none;-webkit-backdrop-filter:none;bord
     </div>
    </div>
    <div class="mosaic" id="mos">
+    <button data-c="cm0"><img src="../landscape-annunziata/img/mercatello-cantiere.jpg" alt="Il grande prato del parco appena posato" loading="lazy" data-ka="a_m0"></button>
     <button data-c="cm1"><img src="../landscape-annunziata/img/mercatello-sentiero.jpg" alt="Prato con camminamento in pietra" loading="lazy" data-ka="a_m1"></button>
     <button data-c="cm2"><img src="../landscape-annunziata/img/mercatello-aiuole.jpg" alt="Aiuole fiorite lungo il viale" loading="lazy" data-ka="a_m2"></button>
     <button data-c="cm3"><img src="../landscape-annunziata/img/mercatello-prato.jpg" alt="Grande prato accanto al vialetto" loading="lazy" data-ka="a_m3"></button>
     <button data-c="cm4"><img src="../landscape-annunziata/img/mercatello-viale.jpg" alt="Viale alberato con prati ai lati" loading="lazy" data-ka="a_m4"></button>
-    <button data-c="cm5"><img src="../landscape-annunziata/img/mercatello-passeggio.jpg" alt="Aiuole e prati lungo la passeggiata" loading="lazy" data-ka="a_m5"></button>
-    <button data-c="cm6"><img src="../landscape-annunziata/img/mercatello-glicine.jpg" alt="Glicine in fiore sul pergolato" loading="lazy" data-ka="a_m6"></button>
+    <button data-c="cm6"><img src="../landscape-annunziata/img/mercatello-posa.jpg" alt="Posa del prato a rotoli con irrigazione" loading="lazy" data-ka="a_m6"></button>
    </div>
   </div>
   <div class="ref rev" id="anantara">
@@ -486,8 +512,8 @@ header{background:#55654A;backdrop-filter:none;-webkit-backdrop-filter:none;bord
   <div class="sec-h"><div><div class="label" data-k="lb1">Prima e dopo</div><h2 data-k="sb">Il risultato si vede</h2></div><p data-k="sbp">Trascina la barra per confrontare lo stato iniziale con il lavoro finito.</p></div>
   <div class="ba-grid">
    <div class="ba-item"><div class="ba"><img src="../landscape-annunziata/img/ba1a.jpg" alt="Prima: aiuola da sistemare" loading="lazy" data-ka="ba1a"><img class="af" src="../landscape-annunziata/img/ba1b.jpg" alt="Dopo: nuovo prato a pronto effetto" loading="lazy" data-ka="ba1b"><span class="tg l" data-k="pr1">Prima</span><span class="tg r" data-k="do1">Dopo</span><div class="bar"></div><input type="range" min="0" max="100" value="50" aria-label="Prima / Dopo"></div><h3 data-k="b1h">Nuovo prato a pronto effetto</h3><p data-k="b1p">Preparazione del terreno, posa del prato a rotoli e piantumazione.</p></div>
-   <div class="ba-item"><div class="ba"><img src="../landscape-annunziata/img/ba2a.jpg" alt="Prima: area verde incolta" loading="lazy" data-ka="ba2a"><img class="af" src="../landscape-annunziata/img/ba2b.jpg" alt="Dopo: area verde ripulita" loading="lazy" data-ka="ba2b"><span class="tg l" data-k="pr1">Prima</span><span class="tg r" data-k="do1">Dopo</span><div class="bar"></div><input type="range" min="0" max="100" value="50" aria-label="Prima / Dopo"></div><h3 data-k="b2h">Ripristino di un'area condominiale</h3><p data-k="b2p">Pulizia dalle infestanti, potature e riordino degli spazi.</p></div>
-   <div class="ba-item"><div class="ba"><img src="../landscape-annunziata/img/ba3a.jpg" alt="Prima: aiuola invasa dall'erba" loading="lazy" data-ka="ba3a"><img class="af" src="../landscape-annunziata/img/ba3b.jpg" alt="Dopo: aiuola pulita" loading="lazy" data-ka="ba3b"><span class="tg l" data-k="pr1">Prima</span><span class="tg r" data-k="do1">Dopo</span><div class="bar"></div><input type="range" min="0" max="100" value="50" aria-label="Prima / Dopo"></div><h3 data-k="b3h">Manutenzione ordinaria</h3><p data-k="b3p">Taglio dell'erba, diserbo e pulizia delle aiuole.</p></div>
+   <div class="ba-item"><div class="ba"><img src="../landscape-annunziata/img/ba-pv1a.jpg" alt="Prima: fascia dell'impianto invasa dalle erbacce" loading="lazy" data-ka="ba2a"><img class="af" src="../landscape-annunziata/img/ba-pv1b.jpg" alt="Dopo: fascia ripulita e tagliata" loading="lazy" data-ka="ba2b"><span class="tg l" data-k="pr1">Prima</span><span class="tg r" data-k="do1">Dopo</span><div class="bar"></div><input type="range" min="0" max="100" value="50" aria-label="Prima / Dopo"></div><h3 data-k="b2h">Impianto fotovoltaico, fascia perimetrale</h3><p data-k="b2p">Taglio dell'erba e bonifica lungo la recinzione, tra i filari dei pannelli.</p></div>
+   <div class="ba-item"><div class="ba"><img src="../landscape-annunziata/img/ba-pv2a.jpg" alt="Prima: impianto con erba alta" loading="lazy" data-ka="ba3a"><img class="af" src="../landscape-annunziata/img/ba-pv2b.jpg" alt="Dopo: impianto con erba tagliata" loading="lazy" data-ka="ba3b"><span class="tg l" data-k="pr1">Prima</span><span class="tg r" data-k="do1">Dopo</span><div class="bar"></div><input type="range" min="0" max="100" value="50" aria-label="Prima / Dopo"></div><h3 data-k="b3h">Impianto fotovoltaico, manutenzione</h3><p data-k="b3p">Taglio dell'erba sotto e tra i pannelli e pulizia dei passaggi.</p></div>
   </div>
  </div>
 </section>
@@ -499,35 +525,75 @@ header{background:#55654A;backdrop-filter:none;-webkit-backdrop-filter:none;bord
  </div>
 </section>
 
-<section class="band">
+<section class="band" id="galleria">
  <div class="wrap">
-  <div class="sec-h"><div><div class="label" data-k="l4">Galleria</div><h2 data-k="s4">Dai nostri cantieri</h2></div><p data-k="s4p">Giardini privati, parchi pubblici, potature e grandi superfici. Tocca una foto per ingrandirla.</p></div>
+  <div class="sec-h"><div><div class="label" data-k="l4">Galleria</div><h2 data-k="s4">Dai nostri cantieri</h2></div><p data-k="s4p">Oltre sessanta foto dai nostri cantieri: giardini, parchi, rotatorie, impianti fotovoltaici e potature. Scegli una categoria e tocca una foto per ingrandirla.</p></div>
+  <div class="gal-f" role="group" aria-label="Filtra le foto"><button type="button" data-cat="all" data-k="gf_all" aria-pressed="true">Tutte</button><button type="button" data-cat="gia" data-k="gf_gia" aria-pressed="false">Giardini e terrazze</button><button type="button" data-cat="pub" data-k="gf_pub" aria-pressed="false">Parchi e verde pubblico</button><button type="button" data-cat="pv" data-k="gf_pv" aria-pressed="false">Fotovoltaico</button><button type="button" data-cat="pot" data-k="gf_pot" aria-pressed="false">Potature e bonifiche</button></div>
   <div class="gal" id="gal">
-   <button class="w t"><img src="../landscape-annunziata/img/olivi-sera.jpg" alt="Uliveto con illuminazione" loading="lazy" data-ka="a_g1"><span data-k="a_g1">Uliveto con illuminazione</span></button>
-   <button class="w"><img src="../landscape-annunziata/img/giardino-padiglione.jpg" alt="Giardino con camminamento in pietra" loading="lazy" data-ka="g_pad"><span data-k="g_pad">Giardino con camminamento in pietra</span></button>
-   <button class="t"><img src="../landscape-annunziata/img/vialetto-limoni.jpg" alt="Vialetto tra i limoni" loading="lazy" data-ka="g_lim"><span data-k="g_lim">Vialetto tra i limoni</span></button>
-   <button class="w"><img src="../landscape-annunziata/img/aiuola-strelitzia.jpg" alt="Aiuola con strelitzie e palme nane" loading="lazy" data-ka="g_str"><span data-k="g_str">Aiuola con strelitzie e palme nane</span></button>
-   <button class="t"><img src="../landscape-annunziata/img/tree-climbing-pino.jpg" alt="Potatura di pino in tree climbing" loading="lazy" data-ka="a_g7"><span data-k="a_g7">Potatura di pino in tree climbing</span></button>
-   <button class="w"><img src="../landscape-annunziata/img/aiuola-cycas.jpg" alt="Aiuole fiorite con cycas" loading="lazy" data-ka="g_cyc"><span data-k="g_cyc">Aiuole fiorite con cycas</span></button>
-   <button><img src="../landscape-annunziata/img/giardino-palma-acero.jpg" alt="Giardino con palma e acero rosso" loading="lazy" data-ka="g_pal"><span data-k="g_pal">Giardino con palma e acero rosso</span></button>
-   <button class="w"><img src="../landscape-annunziata/img/scalinata-fiorita.jpg" alt="Bordure fiorite lungo la scalinata" loading="lazy" data-ka="g_sca"><span data-k="g_sca">Bordure fiorite lungo la scalinata</span></button>
-   <button><img src="../landscape-annunziata/img/ulivo-secolare.jpg" alt="Ulivo secolare e prato all'inglese" loading="lazy" data-ka="g_uli"><span data-k="g_uli">Ulivo secolare e prato all'inglese</span></button>
-   <button class="w"><img src="../landscape-annunziata/img/camminamento-parco.jpg" alt="Camminamento in pietra nel parco" loading="lazy" data-ka="g_cam"><span data-k="g_cam">Camminamento in pietra nel parco</span></button>
-   <button><img src="../landscape-annunziata/img/bouganville.jpg" alt="Prato e fioriture sospese" loading="lazy" data-ka="g_fio"><span data-k="g_fio">Prato e fioriture sospese</span></button>
-   <button><img src="../landscape-annunziata/img/giardino-zen.jpg" alt="Giardino zen" loading="lazy" data-ka="a_g2"><span data-k="a_g2">Giardino zen</span></button>
-   <button class="w"><img src="../landscape-annunziata/img/potatura-agrumi.jpg" alt="Potatura di agrumi" loading="lazy" data-ka="g_agr"><span data-k="g_agr">Potatura di agrumi</span></button>
-   <button class="t more"><img src="../landscape-annunziata/img/siepe.jpg" alt="Siepe potata" loading="lazy" data-ka="g_sie"><span data-k="g_sie">Siepe potata</span></button>
-   <button class="w more"><img src="../landscape-annunziata/img/trinciatrice.jpg" alt="Trinciatura di un terreno incolto" loading="lazy" data-ka="g_tri"><span data-k="g_tri">Trinciatura di un terreno incolto</span></button>
-   <button class="more"><img src="../landscape-annunziata/img/palma-parco.jpg" alt="Area verde pubblica con palme" loading="lazy" data-ka="g_ppa"><span data-k="g_ppa">Area verde pubblica con palme</span></button>
-   <button class="w more"><img src="../landscape-annunziata/img/tappeto-fiorito.jpg" alt="Aiuola fiorita" loading="lazy" data-ka="a_g4"><span data-k="a_g4">Aiuola fiorita</span></button>
-   <button class="t more"><img src="../landscape-annunziata/img/camminamento-pietra.jpg" alt="Vialetto in lastre di pietra" loading="lazy" data-ka="g_lst"><span data-k="g_lst">Vialetto in lastre di pietra</span></button>
-   <button class="more"><img src="../landscape-annunziata/img/taglio-erba-parco.jpg" alt="Taglio dell'erba in un'area pubblica" loading="lazy" data-ka="g_tag"><span data-k="g_tag">Taglio dell'erba in un'area pubblica</span></button>
-   <button class="w more"><img src="../landscape-annunziata/img/topiaria-giardino.jpg" alt="Arte topiaria" loading="lazy" data-ka="a_g8"><span data-k="a_g8">Arte topiaria</span></button>
-   <button class="more"><img src="../landscape-annunziata/img/prato-ulivi.jpg" alt="Prato e ulivi" loading="lazy" data-ka="a_g6"><span data-k="a_g6">Prato e ulivi</span></button>
-   <button class="w more"><img src="../landscape-annunziata/img/tree-climber.jpg" alt="Tree climbing" loading="lazy" data-ka="a_g5"><span data-k="a_g5">Tree climbing</span></button>
-   <button class="more"><img src="../landscape-annunziata/img/panchina-prato.jpg" alt="Prato e alberature" loading="lazy" data-ka="g_pan"><span data-k="g_pan">Prato e alberature</span></button>
+   <button data-cat="gia"><img src="../landscape-annunziata/img/g-vialetto-curvo.jpg" alt="Giardino con vialetto e bordure fiorite" loading="lazy" data-ka="gn1"><span data-k="gn1">Giardino con vialetto e bordure fiorite</span></button>
+   <button data-cat="pub"><img src="../landscape-annunziata/img/g-rotatoria-vesuvio.jpg" alt="Rotatoria con vista sul Vesuvio" loading="lazy" data-ka="gn2"><span data-k="gn2">Rotatoria con vista sul Vesuvio</span></button>
+   <button data-cat="pv"><img src="../landscape-annunziata/img/g-pv-squadra.jpg" alt="La squadra al lavoro in un impianto fotovoltaico" loading="lazy" data-ka="gn3"><span data-k="gn3">La squadra al lavoro in un impianto fotovoltaico</span></button>
+   <button data-cat="pot"><img src="../landscape-annunziata/img/tree-climbing-pino.jpg" alt="Potatura di pino in tree climbing" loading="lazy" data-ka="a_g7"><span data-k="a_g7">Potatura di pino in tree climbing</span></button>
+   <button data-cat="gia"><img src="../landscape-annunziata/img/g-giardino-vesuvio.jpg" alt="Prato e palme con vista sul Vesuvio" loading="lazy" data-ka="gn4"><span data-k="gn4">Prato e palme con vista sul Vesuvio</span></button>
+   <button data-cat="pub"><img src="../landscape-annunziata/img/g-aiuole-sintetico.jpg" alt="Aiuole fiorite in piazza" loading="lazy" data-ka="gn5"><span data-k="gn5">Aiuole fiorite in piazza</span></button>
+   <button data-cat="gia"><img src="../landscape-annunziata/img/olivi-sera.jpg" alt="Uliveto con illuminazione" loading="lazy" data-ka="a_g1"><span data-k="a_g1">Uliveto con illuminazione</span></button>
+   <button data-cat="pv"><img src="../landscape-annunziata/img/g-pv-recinzione.jpg" alt="Fascia perimetrale ripulita" loading="lazy" data-ka="gn6"><span data-k="gn6">Fascia perimetrale ripulita</span></button>
+   <button data-cat="gia"><img src="../landscape-annunziata/img/g-piscina-prato.jpg" alt="Prato a bordo piscina" loading="lazy" data-ka="gn7"><span data-k="gn7">Prato a bordo piscina</span></button>
+   <button data-cat="pub"><img src="../landscape-annunziata/img/g-rotatoria-rossa.jpg" alt="Rotatoria con aiuola di fiori rossi" loading="lazy" data-ka="gn8"><span data-k="gn8">Rotatoria con aiuola di fiori rossi</span></button>
+   <button data-cat="pot"><img src="../landscape-annunziata/img/g-bonifica-trattore.jpg" alt="Bonifica con trattore forestale" loading="lazy" data-ka="gn9"><span data-k="gn9">Bonifica con trattore forestale</span></button>
+   <button data-cat="gia"><img src="../landscape-annunziata/img/aiuola-strelitzia.jpg" alt="Aiuola con strelitzie e palme nane" loading="lazy" data-ka="g_str"><span data-k="g_str">Aiuola con strelitzie e palme nane</span></button>
+   <button data-cat="gia"><img src="../landscape-annunziata/img/g-gazebo-cycas.jpg" alt="Cycas e palme intorno al gazebo" loading="lazy" data-ka="gn10"><span data-k="gn10">Cycas e palme intorno al gazebo</span></button>
+   <button data-cat="pv"><img src="../landscape-annunziata/img/g-pv-trattorino.jpg" alt="Taglio dell'erba sotto i pannelli" loading="lazy" data-ka="gn11"><span data-k="gn11">Taglio dell'erba sotto i pannelli</span></button>
+   <button data-cat="pub"><img src="../landscape-annunziata/img/g-parco-sera.jpg" alt="Nuovo prato al parco, al tramonto" loading="lazy" data-ka="gn12"><span data-k="gn12">Nuovo prato al parco, al tramonto</span></button>
+   <button data-cat="pot"><img src="../landscape-annunziata/img/potatura-agrumi.jpg" alt="Potatura di agrumi" loading="lazy" data-ka="g_agr"><span data-k="g_agr">Potatura di agrumi</span></button>
+   <button data-cat="gia"><img src="../landscape-annunziata/img/g-decking-ulivo.jpg" alt="Prato, decking e ulivo" loading="lazy" data-ka="gn13"><span data-k="gn13">Prato, decking e ulivo</span></button>
+   <button data-cat="pub"><img src="../landscape-annunziata/img/g-rotatoria-graminacee.jpg" alt="Rotatoria con graminacee" loading="lazy" data-ka="gn14"><span data-k="gn14">Rotatoria con graminacee</span></button>
+   <button data-cat="pv"><img src="../landscape-annunziata/img/g-pv-filari.jpg" alt="Erba tagliata tra i filari" loading="lazy" data-ka="gn15"><span data-k="gn15">Erba tagliata tra i filari</span></button>
+   <button data-cat="gia"><img src="../landscape-annunziata/img/giardino-palma-acero.jpg" alt="Giardino con palma e acero rosso" loading="lazy" data-ka="g_pal"><span data-k="g_pal">Giardino con palma e acero rosso</span></button>
+   <button data-cat="gia"><img src="../landscape-annunziata/img/g-doccia-giardino.jpg" alt="Giardino con ortensie" loading="lazy" data-ka="gn16"><span data-k="gn16">Giardino con ortensie</span></button>
+   <button data-cat="pub"><img src="../landscape-annunziata/img/g-aiuole-fiorite.jpg" alt="Aiuole fiorite e prato" loading="lazy" data-ka="gn17"><span data-k="gn17">Aiuole fiorite e prato</span></button>
+   <button data-cat="pot"><img src="../landscape-annunziata/img/g-potatura-siepi.jpg" alt="Potatura delle siepi lungo una strada" loading="lazy" data-ka="gn18"><span data-k="gn18">Potatura delle siepi lungo una strada</span></button>
+   <button data-cat="gia"><img src="../landscape-annunziata/img/scalinata-fiorita.jpg" alt="Bordure fiorite lungo la scalinata" loading="lazy" data-ka="g_sca"><span data-k="g_sca">Bordure fiorite lungo la scalinata</span></button>
+   <button data-cat="pv"><img src="../landscape-annunziata/img/g-pv-cabina.jpg" alt="Impianto dopo il taglio dell'erba" loading="lazy" data-ka="gn19"><span data-k="gn19">Impianto dopo il taglio dell'erba</span></button>
+   <button data-cat="gia"><img src="../landscape-annunziata/img/g-sintetico-lastre.jpg" alt="Prato sintetico con lastre in pietra" loading="lazy" data-ka="gn20"><span data-k="gn20">Prato sintetico con lastre in pietra</span></button>
+   <button data-cat="pub"><img src="../landscape-annunziata/img/g-rotatoria-fiori.jpg" alt="Rotatoria: nuove aiuole" loading="lazy" data-ka="gn21"><span data-k="gn21">Rotatoria: nuove aiuole</span></button>
+   <button data-cat="pot"><img src="../landscape-annunziata/img/tree-climber.jpg" alt="Tree climbing" loading="lazy" data-ka="a_g5"><span data-k="a_g5">Tree climbing</span></button>
+   <button data-cat="gia"><img src="../landscape-annunziata/img/g-camminamento.jpg" alt="Camminamento e nuovo prato" loading="lazy" data-ka="gn22"><span data-k="gn22">Camminamento e nuovo prato</span></button>
+   <button data-cat="pub"><img src="../landscape-annunziata/img/camminamento-parco.jpg" alt="Camminamento in pietra nel parco" loading="lazy" data-ka="g_cam"><span data-k="g_cam">Camminamento in pietra nel parco</span></button>
+   <button data-cat="gia"><img src="../landscape-annunziata/img/g-vialetto-cycas.jpg" alt="Vialetto tra le cycas" loading="lazy" data-ka="gn23"><span data-k="gn23">Vialetto tra le cycas</span></button>
+   <button data-cat="pub"><img src="../landscape-annunziata/img/g-rotatoria-aiuola.jpg" alt="Rotatoria con aiuola fiorita" loading="lazy" data-ka="gn24"><span data-k="gn24">Rotatoria con aiuola fiorita</span></button>
+   <button data-cat="pot"><img src="../landscape-annunziata/img/siepe.jpg" alt="Siepe potata" loading="lazy" data-ka="g_sie"><span data-k="g_sie">Siepe potata</span></button>
+   <button data-cat="gia"><img src="../landscape-annunziata/img/ulivo-secolare.jpg" alt="Ulivo secolare e prato all'inglese" loading="lazy" data-ka="g_uli"><span data-k="g_uli">Ulivo secolare e prato all'inglese</span></button>
+   <button data-cat="gia"><img src="../landscape-annunziata/img/g-sintetico-terrazza.jpg" alt="Prato sintetico sul terrazzo" loading="lazy" data-ka="gn25"><span data-k="gn25">Prato sintetico sul terrazzo</span></button>
+   <button data-cat="pub"><img src="../landscape-annunziata/img/g-rotatoria-sassi.jpg" alt="Rotatoria: aiuole in ghiaia" loading="lazy" data-ka="gn26"><span data-k="gn26">Rotatoria: aiuole in ghiaia</span></button>
+   <button data-cat="pot"><img src="../landscape-annunziata/img/trinciatrice.jpg" alt="Trinciatura di un terreno incolto" loading="lazy" data-ka="g_tri"><span data-k="g_tri">Trinciatura di un terreno incolto</span></button>
+   <button data-cat="gia"><img src="../landscape-annunziata/img/bouganville.jpg" alt="Prato e fioriture sospese" loading="lazy" data-ka="g_fio"><span data-k="g_fio">Prato e fioriture sospese</span></button>
+   <button data-cat="gia"><img src="../landscape-annunziata/img/g-oleandri.jpg" alt="Oleandri lungo il viale" loading="lazy" data-ka="gn27"><span data-k="gn27">Oleandri lungo il viale</span></button>
+   <button data-cat="pub"><img src="../landscape-annunziata/img/g-rotatoria-vasi.jpg" alt="Rotatoria: piantumazione" loading="lazy" data-ka="gn28"><span data-k="gn28">Rotatoria: piantumazione</span></button>
+   <button data-cat="pot"><img src="../landscape-annunziata/img/g-bonifica-terreno.jpg" alt="Bonifica di un'area incolta" loading="lazy" data-ka="gn29"><span data-k="gn29">Bonifica di un'area incolta</span></button>
+   <button data-cat="gia"><img src="../landscape-annunziata/img/giardino-zen.jpg" alt="Giardino zen" loading="lazy" data-ka="a_g2"><span data-k="a_g2">Giardino zen</span></button>
+   <button data-cat="gia"><img src="../landscape-annunziata/img/g-sintetico-statua.jpg" alt="Prato sintetico in giardino" loading="lazy" data-ka="gn30"><span data-k="gn30">Prato sintetico in giardino</span></button>
+   <button data-cat="pub"><img src="../landscape-annunziata/img/palma-parco.jpg" alt="Area verde pubblica con palme" loading="lazy" data-ka="g_ppa"><span data-k="g_ppa">Area verde pubblica con palme</span></button>
+   <button data-cat="pot"><img src="../landscape-annunziata/img/g-mezzo-ditta.jpg" alt="Il nostro mezzo in cantiere" loading="lazy" data-ka="gn31"><span data-k="gn31">Il nostro mezzo in cantiere</span></button>
+   <button data-cat="gia"><img src="../landscape-annunziata/img/g-aiuola-pacciamata.jpg" alt="Nuova aiuola pacciamata" loading="lazy" data-ka="gn32"><span data-k="gn32">Nuova aiuola pacciamata</span></button>
+   <button data-cat="pub"><img src="../landscape-annunziata/img/taglio-erba-parco.jpg" alt="Taglio dell'erba in un'area pubblica" loading="lazy" data-ka="g_tag"><span data-k="g_tag">Taglio dell'erba in un'area pubblica</span></button>
+   <button data-cat="gia"><img src="../landscape-annunziata/img/tappeto-fiorito.jpg" alt="Aiuola fiorita" loading="lazy" data-ka="a_g4"><span data-k="a_g4">Aiuola fiorita</span></button>
+   <button data-cat="pub"><img src="../landscape-annunziata/img/g-fioriera.jpg" alt="Fioriera di gerani" loading="lazy" data-ka="gn33"><span data-k="gn33">Fioriera di gerani</span></button>
+   <button data-cat="gia"><img src="../landscape-annunziata/img/g-siepe-cipressi.jpg" alt="Siepe di cipressi lungo il vialetto" loading="lazy" data-ka="gn34"><span data-k="gn34">Siepe di cipressi lungo il vialetto</span></button>
+   <button data-cat="gia"><img src="../landscape-annunziata/img/g-pergolato.jpg" alt="Terrazza con pergolato" loading="lazy" data-ka="gn35"><span data-k="gn35">Terrazza con pergolato</span></button>
+   <button data-cat="gia"><img src="../landscape-annunziata/img/giardino-padiglione.jpg" alt="Giardino con camminamento in pietra" loading="lazy" data-ka="g_pad"><span data-k="g_pad">Giardino con camminamento in pietra</span></button>
+   <button data-cat="gia"><img src="../landscape-annunziata/img/g-agave-ulivo.jpg" alt="Giardino con agave e ulivo" loading="lazy" data-ka="gn36"><span data-k="gn36">Giardino con agave e ulivo</span></button>
+   <button data-cat="gia"><img src="../landscape-annunziata/img/vialetto-limoni.jpg" alt="Vialetto tra i limoni" loading="lazy" data-ka="g_lim"><span data-k="g_lim">Vialetto tra i limoni</span></button>
+   <button data-cat="gia"><img src="../landscape-annunziata/img/g-aiuola-sassi.jpg" alt="Aiuola con sassi bianchi" loading="lazy" data-ka="gn37"><span data-k="gn37">Aiuola con sassi bianchi</span></button>
+   <button data-cat="gia"><img src="../landscape-annunziata/img/aiuola-cycas.jpg" alt="Aiuole fiorite con cycas" loading="lazy" data-ka="g_cyc"><span data-k="g_cyc">Aiuole fiorite con cycas</span></button>
+   <button data-cat="gia"><img src="../landscape-annunziata/img/g-sintetico-posa.jpg" alt="Posa di prato sintetico" loading="lazy" data-ka="gn38"><span data-k="gn38">Posa di prato sintetico</span></button>
+   <button data-cat="gia"><img src="../landscape-annunziata/img/camminamento-pietra.jpg" alt="Vialetto in lastre di pietra" loading="lazy" data-ka="g_lst"><span data-k="g_lst">Vialetto in lastre di pietra</span></button>
+   <button data-cat="gia"><img src="../landscape-annunziata/img/topiaria-giardino.jpg" alt="Arte topiaria" loading="lazy" data-ka="a_g8"><span data-k="a_g8">Arte topiaria</span></button>
+   <button data-cat="gia"><img src="../landscape-annunziata/img/g-cantiere-giardino.jpg" alt="Preparazione del terreno per un nuovo giardino" loading="lazy" data-ka="gn39"><span data-k="gn39">Preparazione del terreno per un nuovo giardino</span></button>
+   <button data-cat="gia"><img src="../landscape-annunziata/img/prato-ulivi.jpg" alt="Prato e ulivi" loading="lazy" data-ka="a_g6"><span data-k="a_g6">Prato e ulivi</span></button>
+   <button data-cat="gia"><img src="../landscape-annunziata/img/panchina-prato.jpg" alt="Prato e alberature" loading="lazy" data-ka="g_pan"><span data-k="g_pan">Prato e alberature</span></button>
   </div>
-  <div class="gal-more"><button class="btn pri" type="button" id="gm" data-k="gm">Mostra altre foto</button></div>
+  <div class="gal-more"><button class="btn pri" type="button" id="gm">Mostra tutte le foto</button></div>
  </div>
 </section>
 
@@ -592,7 +658,7 @@ header{background:#55654A;backdrop-filter:none;-webkit-backdrop-filter:none;bord
   <div class="cols">
    <div><div class="flogo" role="img" aria-label="Landscape Annunziata - Professionisti del verde"><svg class="fm" viewBox="0 0 554 415" aria-hidden="true"><use href="#lg-mark"/></svg><svg class="ft" viewBox="0 0 865 239" aria-hidden="true"><use href="#lg-text"/></svg></div><p style="margin-top:10px;opacity:.8;max-width:360px" data-k="ft">Giardinieri dal 1964. Progettazione, realizzazione e manutenzione del verde, da Trecase in tutta Italia.</p></div>
    <div><h4 data-k="fh1">Contatti</h4><ul><li><a href="tel:+393314004570">+39 331 400 4570</a></li><li><a href="tel:+3908119716371">081 1971 6371</a></li><li><a href="mailto:annunziata_odv@outlook.com">annunziata_odv@outlook.com</a></li><li>Via Dante 69, 80040 Trecase (NA)</li></ul></div>
-   <div><h4 data-k="fh2">Sito</h4><ul><li><a href="#servizi" data-k="n1">Servizi</a></li><li><a href="#lavori" data-k="n2">Lavori</a></li><li><a href="#chi-siamo" data-k="n3">Chi siamo</a></li><li><a href="#contatti">Privacy</a></li></ul></div>
+   <div><h4 data-k="fh2">Sito</h4><ul><li><a href="#servizi" data-k="n1">Servizi</a></li><li><a href="#lavori" data-k="n2">Lavori</a></li><li><a href="#galleria" data-k="n5">Galleria</a></li><li><a href="#chi-siamo" data-k="n3">Chi siamo</a></li><li><a href="#contatti">Privacy</a></li></ul></div>
   </div>
   <div class="bot"><span data-k="fb">Landscape Annunziata di Ciro Annunziata · P.IVA 09172151210</span><a href="https://www.lucianosalierno.it" target="_blank" rel="noopener nofollow" data-k="sig">Sito realizzato da Luciano Salierno</a></div>
  </div>
@@ -608,7 +674,7 @@ header{background:#55654A;backdrop-filter:none;-webkit-backdrop-filter:none;bord
 </div>
 
 <script>{
-const EN={note:"Website preview: temporary texts",tagline:"GREEN SPACE PROFESSIONALS",n1:"Services",n2:"Projects",n3:"About us",n4:"Contact",call:"Call us",
+const EN={a_pv:"Solar farm with grass cut between the rows",a_m0:"The park's large lawn, just laid",a_m6:"Laying turf with irrigation",v5:"Controlled felling with an aerial platform",v6:"Pruning a pine at height",v7:"Pruning pines with an aerial platform",b2h:"Solar farm, perimeter strip",b2p:"Mowing and clearing along the fence, between the panel rows.",b3h:"Solar farm, maintenance",b3p:"Mowing under and between the panels and clearing the paths.",ba2a:"Before: strip overrun by weeds",ba2b:"After: strip cleared and mowed",ba3a:"Before: solar farm with tall grass",ba3b:"After: solar farm with mowed grass",gf_all:"All",gf_gia:"Gardens and terraces",gf_pub:"Parks and public green spaces",gf_pv:"Solar farms",gf_pot:"Pruning and clearing",n5:"Gallery",s4p:"Over sixty photos from our job sites: gardens, parks, roundabouts, solar farms and pruning. Pick a category and tap a photo to enlarge it.",a_hero:"Parco del Mercatello, Salerno",a_pi:"Garden with lawn and curved path",gn1:"Garden with path and flower borders",gn2:"Roundabout overlooking Vesuvius",gn3:"Our team at work on a solar farm",gn4:"Lawn and palms overlooking Vesuvius",gn5:"Flower beds in a town square",gn6:"Cleared perimeter strip",gn7:"Poolside lawn",gn8:"Roundabout with red flower bed",gn9:"Land clearing with a forestry tractor",gn10:"Sago palms and palms around the gazebo",gn11:"Mowing under the panels",gn12:"New park lawn at dusk",gn13:"Lawn, decking and olive tree",gn14:"Roundabout with ornamental grasses",gn15:"Grass cut between the rows",gn16:"Garden with hydrangeas",gn17:"Flower beds and lawn",gn18:"Roadside hedge trimming",gn19:"Solar farm after mowing",gn20:"Artificial grass with stone slabs",gn21:"Roundabout: new flower beds",gn22:"Walkway and new lawn",gn23:"Path among sago palms",gn24:"Roundabout with flower bed",gn25:"Artificial lawn on a terrace",gn26:"Roundabout: gravel beds",gn27:"Oleanders along the drive",gn28:"Roundabout: planting",gn29:"Clearing an overgrown area",gn30:"Artificial lawn in a garden",gn31:"Our truck on site",gn32:"New mulched flower bed",gn33:"Geranium planter",gn34:"Cypress hedge along the path",gn35:"Terrace with pergola",gn36:"Garden with agave and olive tree",gn37:"Flower bed with white pebbles",gn38:"Artificial grass installation",gn39:"Preparing the soil for a new garden",note:"Website preview: temporary texts",tagline:"GREEN SPACE PROFESSIONALS",n1:"Services",n2:"Projects",n3:"About us",n4:"Contact",call:"Call us",
 h1:"Your green spaces in good hands, <em>from home gardens to large-scale sites</em>",hp:"Landscape maintenance and design, vegetation management for solar farms and reclamation of overgrown land, for homeowners, businesses and public bodies. Based in Trecase, working all over Italy.",
 b1:"Book a free site visit",b2:"See our work",k1:"company founded",k2:"people on our team",k3b:"Own equipment",k3:"from hedge trimmers to tractors",k4b:"Italy",k4:"and abroad",
 l1:"Our specialities",s1:"What we do best",s1p:"Three areas we work on every day, with trained staff and professional equipment, from private gardens to large sites.",
@@ -664,14 +730,17 @@ const setLang=l=>{
  document.title=l==='en'?'Landscape Annunziata | Green space professionals':'Landscape Annunziata | Professionisti del verde';
  document.querySelectorAll('.lang button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===l));
  try{localStorage.setItem('la-lang',l)}catch(e){}
+ if(window.galUpd)galUpd();
 };
 document.querySelectorAll('.lang button').forEach(b=>b.addEventListener('click',()=>setLang(b.dataset.l)));
 let saved=null;try{saved=localStorage.getItem('la-lang')}catch(e){}
 if(saved==='en')setLang('en');
 const f=document.getElementById('f'),ok=document.getElementById('ok');
 f.addEventListener('submit',e=>{e.preventDefault();ok.style.display='block';});
-const gal=document.getElementById('gal'),gm=document.getElementById('gm');
-gm.addEventListener('click',()=>{const o=gal.classList.toggle('open');gm.dataset.k=o?'gl':'gm';const l=document.documentElement.lang;gm.innerHTML=l==='en'?EN[gm.dataset.k]:(o?'Mostra meno foto':'Mostra altre foto');if(!o)gal.scrollIntoView({block:'start'})});
+const gal=document.getElementById('gal'),gm=document.getElementById('gm'),gfb=[...document.querySelectorAll('.gal-f button')];let gcat='all',gopen=false;const GL=12;
+window.galUpd=()=>{const bs=[...gal.children],vis=bs.filter(b=>gcat==='all'||b.dataset.cat===gcat);bs.forEach(b=>b.classList.add('hide'));vis.forEach((b,i)=>b.classList.toggle('hide',!gopen&&i>=GL));gm.parentElement.style.display=vis.length>GL?'':'none';const en=document.documentElement.lang==='en';gm.textContent=gopen?(en?'Show fewer photos':'Mostra meno foto'):(en?'Show all photos ('+vis.length+')':'Mostra tutte le foto ('+vis.length+')')};
+gfb.forEach(b=>b.addEventListener('click',()=>{gcat=b.dataset.cat;gopen=false;gfb.forEach(x=>x.setAttribute('aria-pressed',x===b));galUpd()}));
+gm.addEventListener('click',()=>{gopen=!gopen;galUpd();if(!gopen)document.getElementById('galleria').scrollIntoView({block:'start'})});galUpd();
 document.querySelectorAll('.ba').forEach(b=>{const r=b.querySelector('input');const u=()=>b.style.setProperty('--p',r.value+'%');r.addEventListener('input',u);u()});
 const vids=[...document.querySelectorAll('.vid video')];const rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
 if(rm){vids.forEach(v=>{v.controls=true})}else if('IntersectionObserver' in window){const io=new IntersectionObserver(es=>es.forEach(e=>{const v=e.target;if(e.isIntersecting){v.play().catch(()=>{})}else v.pause()}),{threshold:.35});vids.forEach(v=>io.observe(v))}
