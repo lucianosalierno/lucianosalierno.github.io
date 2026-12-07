@@ -183,6 +183,106 @@ footer .bot{border-top:1px solid rgba(244,239,226,.14);margin-top:40px;padding-t
  .feat,.svc,.refs,.steps,.row2,.ba-grid{grid-template-columns:minmax(0,1fr)}.vids{gap:10px}.vals{grid-template-columns:minmax(0,1fr)}.vid figcaption{font-size:13px;padding:30px 10px 10px}.hero{min-height:620px}.hero::after{background:linear-gradient(0deg,rgba(22,25,13,.9) 18%,rgba(22,25,13,.3) 80%)}.kpi b{font-size:26px}
  .wa span{display:none}.wa{padding:16px;border-radius:50%}.gal span{font-size:11.5px;left:8px;bottom:8px}.facts div{grid-template-columns:minmax(0,1fr);gap:2px}.call .t{display:none}}
 @media(max-width:1020px){.ref.rev{grid-template-columns:minmax(0,1fr)}.ref.rev .ref-txt{order:0}}
+
+/* ===== v2: layout centrato, più largo, con profondità ===== */
+:root{--shadow:0 1px 2px rgba(25,28,16,.06),0 18px 44px -18px rgba(25,28,16,.32);--shadow-lg:0 2px 4px rgba(25,28,16,.06),0 30px 64px -22px rgba(25,28,16,.45)}
+.wrap{max-width:1360px}
+.band{padding:clamp(64px,8vw,120px) max(5vw,18px);position:relative}
+.band:not(.italy):not(.work){background-image:radial-gradient(900px 340px at 50% 0%,color-mix(in srgb,var(--leaf) 9%,transparent),transparent 72%)}
+header{transition:box-shadow .3s}header.sc{box-shadow:0 12px 32px -14px rgba(0,0,0,.55)}
+/* hero */
+.hero{display:flex;flex-direction:column;justify-content:space-between;min-height:min(94vh,880px);align-items:stretch}
+.hero>img{object-position:center 55%;animation:kb 24s ease-out both}
+@keyframes kb{from{transform:scale(1.09)}to{transform:scale(1)}}
+.hero::after{background:radial-gradient(ellipse 80% 65% at 50% 32%,rgba(16,19,9,.55),rgba(16,19,9,0) 72%),linear-gradient(180deg,rgba(16,19,9,.78) 0%,rgba(16,19,9,.5) 40%,rgba(16,19,9,.22) 64%,rgba(16,19,9,.82) 100%)}
+.hero .txt{max-width:1180px;text-align:center;padding-top:clamp(44px,8vh,96px)}
+.hero h1{max-width:none;font-size:clamp(42px,6.2vw,86px);text-shadow:0 2px 30px rgba(0,0,0,.35)}
+.hero h1 em{display:block}
+.hero p{max-width:780px;margin:22px auto 0;font-size:clamp(17px,1.5vw,20px);text-shadow:0 1px 14px rgba(0,0,0,.4)}
+.hero .btns{justify-content:center;gap:16px;margin-top:34px}
+.hero .btn{min-width:290px;min-height:56px;font-size:16.5px;box-shadow:0 14px 30px -12px rgba(0,0,0,.55)}
+.hero .btn.ghost{backdrop-filter:blur(6px);background:rgba(255,255,255,.1)}
+.btn:hover{transform:translateY(-2px)}
+.kpi{max-width:1180px;margin:clamp(36px,6vh,64px) auto clamp(24px,4vh,40px);padding:0;width:calc(100% - 2*max(5vw,18px));background:rgba(18,21,11,.5);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,.16);border-radius:22px;gap:0;box-shadow:0 24px 60px -24px rgba(0,0,0,.7);overflow:hidden}
+.kpi div{border:0;border-left:1px solid rgba(255,255,255,.14);padding:20px 16px;text-align:center}
+.kpi div:first-child{border-left:0}
+.kpi b{font-size:clamp(26px,2.4vw,34px)}
+/* titoli di sezione centrati */
+.sec-h,.sec-h.c{display:block;text-align:center;max-width:860px;margin:0 auto clamp(36px,4vw,56px)}
+.sec-h p{max-width:720px;margin:16px auto 0}
+.label{justify-content:center}
+.sec-h .label::after,.ref-txt .label::after,.svc-side .label::after{content:"";width:22px;height:2px;background:currentColor}
+/* card servizi */
+.feat{gap:clamp(18px,2vw,28px)}
+.card{transition:transform .35s,box-shadow .35s}.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg)}
+.card .pic img{transition:transform .8s}.card:hover .pic img{transform:scale(1.05)}
+.card .in{text-align:center;padding:26px 28px 30px}
+/* tutti i servizi */
+.svc-wrap{display:block}
+.svc-side{text-align:center;max-width:860px;margin:0 auto clamp(36px,4vw,56px)}
+.svc-side p{max-width:720px;margin-inline:auto}
+.svc-side img{display:none}
+.svc{gap:clamp(18px,2vw,28px)}
+.grp{background:var(--bg);border:1px solid var(--line);border-radius:20px;padding:28px 28px 18px;box-shadow:var(--shadow);transition:transform .35s,box-shadow .35s}
+.grp:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg)}
+.grp h3{text-align:center}.grp li:last-child{border-bottom:0}
+/* video */
+.work{background:radial-gradient(1000px 420px at 50% 0%,#2E331F,#1E2116 70%)}
+.vids{gap:clamp(12px,1.6vw,22px)}.vid figcaption{text-align:center}
+.vid{transition:transform .35s}.vid:hover{transform:translateY(-5px)}
+.ig-w{text-align:center}.ig{margin-top:34px}
+/* referenze centrate */
+.ref,.ref.rev{display:block}
+.ref.rev{margin-top:clamp(72px,8vw,120px);padding-top:clamp(56px,6vw,90px);border-top:1px solid var(--line)}
+.ref-txt{position:static;text-align:center;max-width:900px;margin:0 auto 34px}
+.ref-txt p{max-width:760px;margin:14px auto 0}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;border:0;margin-top:28px;text-align:center}
+.facts div{display:block;background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:16px 18px;box-shadow:var(--shadow)}
+.facts b{display:block;font-size:13px;margin-bottom:4px}
+.mosaic{grid-auto-rows:clamp(170px,17vw,270px);gap:12px}
+.mosaic button{aspect-ratio:auto!important;box-shadow:var(--shadow);border-radius:16px}
+.mosaic.m2 button:nth-child(-n+2){grid-row:span 2}
+.refs{gap:clamp(14px,1.6vw,22px);margin-top:clamp(56px,6vw,80px)}
+.rc{text-align:center;transition:transform .35s,box-shadow .35s}.rc:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg)}
+/* prima e dopo */
+.ba-grid{gap:clamp(18px,2vw,28px)}.ba-item{text-align:center}.ba{box-shadow:var(--shadow-lg)}
+/* italia */
+.italy{background:radial-gradient(900px 380px at 50% 50%,#4C5434,var(--olive) 70%)}
+.italy .wrap{text-align:center}.italy .wrap>div{max-width:820px;margin:0 auto}
+.italy .deco{left:50%;right:auto;top:50%;transform:translate(-50%,-50%);width:560px;opacity:.06}
+/* galleria */
+.gal{grid-auto-rows:clamp(190px,17vw,290px);gap:14px}
+.gal button{box-shadow:var(--shadow)}
+/* chi siamo */
+.about{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,80px)}
+.about .story p:first-child{margin-top:0}
+.about-foot{max-width:1000px;margin:clamp(40px,5vw,64px) auto 0;text-align:center}
+.quote{border:0;border-radius:20px;text-align:center;padding:26px 32px;background:var(--soft);box-shadow:var(--shadow);margin-top:0}
+.vals{gap:clamp(14px,2vw,28px);margin-top:28px}.vals div{border-top:0;background:var(--bg);border:1px solid var(--line);border-radius:18px;padding:20px 18px;box-shadow:var(--shadow)}
+/* come lavoriamo */
+.step{text-align:center;transition:transform .35s,box-shadow .35s}.step:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg)}.step .ic{margin:0 auto 16px}
+/* contatti */
+.contact{grid-template-columns:minmax(0,1fr) minmax(0,1fr);max-width:1180px;margin:0 auto}
+form,.info{box-shadow:var(--shadow-lg)}
+.info{text-align:center;align-content:center}
+/* footer */
+footer .cols{text-align:center;max-width:1180px;margin:0 auto}footer .flogo{margin:0 auto 22px}footer .bot{justify-content:center;text-align:center;max-width:1180px;margin:40px auto 0}
+/* comparsa allo scroll */
+.rv{opacity:0;transform:translateY(26px);transition:opacity .8s ease,transform .8s ease}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.hero>img{animation:none}.rv{opacity:1;transform:none}}
+@media(max-width:1020px){.about{grid-template-columns:minmax(0,1fr)}.kpi{grid-template-columns:repeat(2,minmax(0,1fr))}.kpi div:nth-child(3){border-left:0}.kpi div:nth-child(n+3){border-top:1px solid rgba(255,255,255,.14)}.contact{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){
+ .hero{min-height:calc(100svh - 64px)}
+ .hero::after{background:linear-gradient(180deg,rgba(16,19,9,.82) 0%,rgba(16,19,9,.55) 45%,rgba(16,19,9,.35) 65%,rgba(16,19,9,.88) 100%)}
+ .hero .txt{padding-top:44px}.hero h1{font-size:clamp(34px,10vw,44px)}.hero p{font-size:16.5px}
+ .hero .btns{flex-direction:column;align-items:stretch;gap:12px;margin-top:26px}.hero .btn{min-width:0;width:100%}
+ .kpi{width:calc(100% - 36px);border-radius:18px}.kpi div{padding:14px 8px}.kpi b{font-size:22px}.kpi span{font-size:12.5px}
+ .facts{grid-template-columns:minmax(0,1fr)}
+ .mosaic{grid-auto-rows:130px;gap:8px}.mosaic.m2{grid-auto-rows:110px}
+ .gal{grid-auto-rows:160px;gap:10px}
+ .quote{font-size:21px;padding:20px}
+}
 </style>
 </head>
 <body>
@@ -271,7 +371,7 @@ footer .bot{border-top:1px solid rgba(244,239,226,.14);margin-top:40px;padding-t
    <figure class="vid"><video src="vid/fresatura.mp4" poster="vid/fresatura.jpg" muted loop playsinline preload="none" aria-label="Preparazione del terreno con fresa"></video><figcaption data-k="v3">Preparazione del terreno con fresa</figcaption></figure>
    <figure class="vid"><video src="vid/messa-a-dimora.mp4" poster="vid/messa-a-dimora.jpg" muted loop playsinline preload="none" aria-label="Posa del prato a rotoli"></video><figcaption data-k="v4">Posa del prato a rotoli e aiuole</figcaption></figure>
   </div>
-  <a class="ig" href="https://www.instagram.com/landscape_annunziata/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></g></svg><span data-k="igl">Altri video su Instagram</span></a>
+  <div class="ig-w"><a class="ig" href="https://www.instagram.com/landscape_annunziata/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></g></svg><span data-k="igl">Altri video su Instagram</span></a></div>
  </div>
 </section>
 
@@ -375,19 +475,22 @@ footer .bot{border-top:1px solid rgba(244,239,226,.14);margin-top:40px;padding-t
 </section>
 
 <section class="band" id="chi-siamo" style="background:var(--paper);border-block:1px solid var(--line)">
- <div class="wrap about">
+ <div class="wrap">
+  <div class="sec-h"><div><div class="label" data-k="l5">Chi siamo</div><h2 data-k="s5">Giardinieri dal 1964</h2></div></div>
+  <div class="about">
   <div class="story">
-   <div class="label" data-k="l5">Chi siamo</div>
-   <h2 data-k="s5">Giardinieri dal 1964</h2>
    <p data-k="ab1">Dal 1964 la famiglia Annunziata si dedica con passione e competenza alla cura del verde. Ha cominciato Gennaro Annunziata, il fondatore; oggi l'attività è guidata da Ciro Annunziata, che porta avanti una tradizione di famiglia arrivata alla terza generazione.</p>
    <p data-k="ab2">Ci occupiamo di progettazione, realizzazione e manutenzione di spazi verdi pubblici e privati, con soluzioni su misura e un servizio attento a ogni esigenza. La nostra forza è l'esperienza maturata in oltre sessant'anni di lavoro, unita alla serietà e alla passione: per trasformare ogni spazio verde in un ambiente curato, armonioso e di qualità. Nel nostro team lavorano anche paesaggisti, per progettare spazi belli, funzionali e sostenibili.</p>
-   <div class="quote" data-k="q">Tradizione, esperienza e innovazione per prenderci cura del tuo verde.</div>
-   <div class="vals"><div><b data-k="v_1">Affidabilità</b><span data-k="v_1p">Serietà e puntualità in ogni lavoro, dal sopralluogo alla manutenzione.</span></div><div><b data-k="v_2">Professionalità</b><span data-k="v_2p">Personale formato e mezzi professionali per ogni tipo di intervento.</span></div><div><b data-k="v_3">Esperienza</b><span data-k="v_3p">Oltre sessant'anni di lavoro nel verde, tramandati in famiglia.</span></div></div>
   </div>
   <div>
    <div class="box"><h3 data-k="bx1">La squadra</h3><p class="tsize" data-k="tsz">Una squadra di 6 persone, con personale formato per ogni tipo di intervento.</p><ul class="ppl"><li><b>Gennaro Annunziata</b><span data-k="t0">Fondatore</span></li><li><b>Ciro Annunziata</b><span data-k="t1">Titolare</span></li></ul><div class="chips"><span data-k="t2">Supervisore di cantiere</span><span data-k="t3">Caposquadra</span><span data-k="t4">Operai specializzati</span><span data-k="t5">Paesaggisti</span></div></div>
    <div class="box"><h3 data-k="bx2">Formazione e abilitazioni</h3><div class="chips"><span data-k="c_1">Certificazione tree climbing</span><span data-k="c_2">Patentino piattaforme aeree</span><span data-k="c_3">Patentino prodotti fitosanitari</span><span data-k="c_4">Giardiniere d'arte</span><span data-k="c_5">Corso di potatura dell'ulivo</span></div></div>
    <div class="box"><h3 data-k="bx3">Mezzi e attrezzature</h3><div class="chips"><span data-k="m_1">Trattore SAME 130 CV</span><span data-k="m_2">Trattorino forestale e trinciatrice OREC</span><span data-k="m_3">Minipala multifunzione con accessori</span><span data-k="m_4">Biotrituratore Negri</span><span data-k="m_5">Rasaerba e trattorini</span><span data-k="m_6">Decespugliatori, tosasiepi e motoseghe</span></div></div>
+  </div>
+  </div>
+  <div class="about-foot">
+   <div class="quote" data-k="q">Tradizione, esperienza e innovazione per prenderci cura del tuo verde.</div>
+   <div class="vals"><div><b data-k="v_1">Affidabilità</b><span data-k="v_1p">Serietà e puntualità in ogni lavoro, dal sopralluogo alla manutenzione.</span></div><div><b data-k="v_2">Professionalità</b><span data-k="v_2p">Personale formato e mezzi professionali per ogni tipo di intervento.</span></div><div><b data-k="v_3">Esperienza</b><span data-k="v_3p">Oltre sessant'anni di lavoro nel verde, tramandati in famiglia.</span></div></div>
   </div>
  </div>
 </section>
@@ -526,6 +629,12 @@ document.getElementById('lbp').addEventListener('click',()=>show(cur-1));
 document.getElementById('lbn').addEventListener('click',()=>show(cur+1));
 lb.addEventListener('click',e=>{if(e.target===lb)close()});
 document.addEventListener('keydown',e=>{if(!lb.classList.contains('on'))return;if(e.key==='Escape')close();if(e.key==='ArrowLeft')show(cur-1);if(e.key==='ArrowRight')show(cur+1);});
-}</script>
+}
+(function(){const h=document.querySelector('header');const f=()=>h.classList.toggle('sc',scrollY>10);addEventListener('scroll',f,{passive:true});f();
+if(matchMedia('(prefers-reduced-motion: reduce)').matches||!('IntersectionObserver' in window))return;
+const els=document.querySelectorAll('.sec-h,.card,.grp,.svc-side,.vid,.ref-txt,.facts div,.mosaic,.rc,.ba-item,.italy .wrap>div,.about .story,.about .box,.about-foot,.step,form,.info');
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){const t=e.target;t.classList.add('in');io.unobserve(t);setTimeout(()=>{t.classList.remove('rv','in');t.style.transitionDelay=''},1200)}}),{rootMargin:'0px 0px -8% 0px'});
+els.forEach((el,i)=>{el.classList.add('rv');el.style.transitionDelay=((i%4)*70)+'ms';io.observe(el)});})();
+</script>
 </body>
 </html>
