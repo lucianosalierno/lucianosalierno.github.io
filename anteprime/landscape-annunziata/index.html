@@ -283,6 +283,15 @@ footer .cols{text-align:center;max-width:1180px;margin:0 auto}footer .flogo{marg
  .gal{grid-auto-rows:160px;gap:10px}
  .quote{font-size:21px;padding:20px}
 }
+
+/* pulsanti hero agli angoli in alto (desktop e tablet) */
+@media(min-width:761px){
+ .hero{position:relative}
+ .hero .btns{position:absolute;z-index:2;top:clamp(20px,3vh,32px);left:50%;transform:translateX(-50%);width:calc(100% - 2*max(4vw,16px));max-width:1360px;margin:0;justify-content:space-between}
+ .hero .btn{min-width:260px}
+ .hero .txt{padding-top:clamp(110px,15vh,150px)}
+}
+@media(max-width:760px){.hero{justify-content:flex-start}.hero .btns{position:relative;z-index:1;padding:0 18px;justify-content:center}.hero .kpi{margin-top:auto;margin-bottom:24px}.hero .kpi{margin-top:max(28px,auto)}}
 </style>
 </head>
 <body>
@@ -316,8 +325,8 @@ footer .cols{text-align:center;max-width:1180px;margin:0 auto}footer .flogo{marg
  <div class="txt">
   <h1 data-k="h1">Giardinieri dal 1964, <em>esperti in ogni intervento sul verde</em></h1>
   <p data-k="hp">Progettazione, realizzazione e manutenzione di parchi e giardini, potature anche in tree climbing, mitigazione di impianti fotovoltaici e bonifica di aree verdi. Per privati, condomini, aziende ed enti pubblici, da Trecase in tutta Italia.</p>
-  <div class="btns"><a class="btn light" href="#contatti" data-k="b1">Richiedi un sopralluogo gratuito</a><a class="btn ghost" href="#lavori" data-k="b2">Guarda i nostri lavori</a></div>
  </div>
+ <div class="btns"><a class="btn light" href="#contatti" data-k="b1">Richiedi un sopralluogo gratuito</a><a class="btn ghost" href="#lavori" data-k="b2">Guarda i nostri lavori</a></div>
  <div class="kpi">
   <div><b data-k="k1b">Dal 1964</b><span data-k="k1">giardinieri di famiglia</span></div>
   <div><b data-k="k2b">3 generazioni</b><span data-k="k2">di esperienza nel verde</span></div>
