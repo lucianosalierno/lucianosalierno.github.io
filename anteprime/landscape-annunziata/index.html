@@ -287,7 +287,7 @@ footer .cols{text-align:center;max-width:1180px;margin:0 auto}footer .flogo{marg
 /* pulsanti hero agli angoli in alto (desktop e tablet) */
 @media(min-width:761px){
  .hero{position:relative}
- .hero .btns{position:absolute;z-index:2;top:clamp(20px,3vh,32px);left:50%;transform:translateX(-50%);width:calc(100% - 2*max(4vw,16px));max-width:1360px;margin:0;justify-content:space-between}
+ .hero .btns{position:absolute;z-index:2;top:clamp(20px,3vh,32px);left:50%;transform:translateX(-50%);width:calc(min(1360px,100%) - 2*max(4vw,16px));max-width:none;margin:0;justify-content:space-between}
  .hero .btn{min-width:260px}
  .hero .txt{padding-top:clamp(110px,15vh,150px)}
 }
